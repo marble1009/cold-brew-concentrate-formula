@@ -5,6 +5,7 @@ Writes one recipe (<=180 chars) to $MAKEFUN_OUTPUT_DIR/entry.txt.
 """
 import os
 
+# Ratio 1:8 concentrate; the salt pinch is the whole trick.
 LINE = (
     "100g coarse-ground coffee + 800g cold water in a jar, stir, lid on, "
     "steep 16h at room temp, filter twice. Dilute 1:1. Secret: a pinch "
